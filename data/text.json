@@ -1,0 +1,24 @@
+{
+  "name": null,
+  "model_name_or_path": null,
+  "dataset_name_or_path": null,
+  "gen_kwargs": {
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "cases": [
+    {
+      "id": "1+1",
+      "prompt": "1+1=?",
+      "label": "2",
+      "answer": "1+1=2. The answer is 2."
+    },
+    {
+      "id": "1x1",
+      "prompt": "1x1=?",
+      "label": "1",
+      "answer": "1x1=1. The answer is 1."
+    }
+  ]
+}

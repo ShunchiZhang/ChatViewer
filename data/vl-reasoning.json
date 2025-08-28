@@ -1,0 +1,28 @@
+{
+  "name": null,
+  "model_name_or_path": null,
+  "dataset_name_or_path": null,
+  "gen_kwargs": {
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null
+  },
+  "cases": [
+    {
+      "id": "compare_two_images",
+      "prompt": "What is the difference between image A <image> and image B <image>",
+      "images": ["./img/cat.png", "./img/cat.png"],
+      "label": "identical",
+      "think": "The two images are the same, showing the same cat.",
+      "answer": "The two images are the same."
+    },
+    {
+      "id": "image_type",
+      "prompt": "What is in this image? <image>",
+      "images": ["./img/cat.png"],
+      "label": "cat",
+      "think": "The image shows a cat.",
+      "answer": "This is a cat."
+    }
+  ]
+}

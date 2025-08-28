@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    // dev
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    // formatter
+    "esbenp.prettier-vscode",
+    "charliermarsh.ruff",
+    // git
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    // life
+    "aaron-bond.better-comments",
+    "howardzuo.vscode-favorites"
+  ]
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LLM Case Study Viewer</title>
+    <link rel="stylesheet" href="/web/style.css" />
+    <script src="/web/app.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div id="breadcrumb" class="breadcrumb">/</div>
+      </header>
+
+      <div class="main-content layout-state-1">
+        <div class="panel experiments-panel">
+          <h2>Experiments</h2>
+          <div id="experiments-list" class="experiments-list"></div>
+        </div>
+
+        <div class="panel data-panel">
+          <h2>Data</h2>
+          <div id="data-list" class="data-list"></div>
+        </div>
+
+        <div class="panel chat-panel">
+          <h2>Chat History</h2>
+          <div id="chat-history" class="chat-history"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="modalImage" />
+      <div class="modal-caption" id="modalCaption"></div>
+    </div>
+  </body>
+</html>
